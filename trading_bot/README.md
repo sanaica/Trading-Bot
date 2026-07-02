@@ -2,6 +2,9 @@
 
 A robust, CLI-based Python trading bot that interacts with the Bybit Testnet. It supports both `Market` and `Limit` orders on USDT Perpetuals (Linear), utilizing the official `pybit` SDK and `Typer` / `Rich` for a clean CLI experience.
 
+## Design Decision: Bybit vs Binance
+Initially considered for Binance Futures, this bot was explicitly engineered for the **Bybit Testnet** to bypass Binance's recent mandatory KYC (Know Your Customer) walls. Binance currently requires linking government-issued ID (such as PAN/Aadhaar via DigiLocker) just to generate Testnet API keys. Bybit provides a completely frictionless, zero-KYC testing environment that allows for rigorous, production-level API evaluation without forcing developers or reviewers to compromise their personal data security.
+
 ## Features
 - Connects directly to the Bybit Testnet (`https://api-testnet.bybit.com`).
 - Includes a `--mock` mode to safely test the bot's logic and UI locally without hitting the API.
